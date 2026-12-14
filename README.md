@@ -6,7 +6,7 @@ Public downloads for Artlets. The files are attached to this repository's [Relea
 
 An editor addon for Godot 4.7: browse an Artlets library and place its assets, build live Shapes with their parameters in the Inspector, and receive Shapes sent from Artlets pages (Send to Godot).
 
-**Latest: [Artlets for Godot 0.2.0](https://github.com/shapesquad/ShapeSquad-Downloads/releases/tag/godot-v0.2.0)**, [download artlets-godot-0.2.0.zip](https://github.com/shapesquad/ShapeSquad-Downloads/releases/download/godot-v0.2.0/artlets-godot-0.2.0.zip) (132 KB)
+**Latest: [Artlets for Godot 0.2.1](https://github.com/shapesquad/ShapeSquad-Downloads/releases/tag/godot-v0.2.1)**, [download artlets-godot-0.2.1.zip](https://github.com/shapesquad/ShapeSquad-Downloads/releases/download/godot-v0.2.1/artlets-godot-0.2.1.zip) (132 KB)
 
 1. Unzip it into your Godot project's folder, so that `addons/artlets/` sits next to `project.godot`.
 2. In Godot, open Project → Project Settings → Plugins and turn on **Artlets**.
@@ -20,5 +20,5 @@ Placing library assets works straight away. Live Shapes, variations and layouts 
 Each file has a `.sha256` next to it in its release. In PowerShell:
 
 ```powershell
-Get-FileHash .\artlets-godot-0.2.0.zip -Algorithm SHA256
+Get-FileHash .\artlets-godot-0.2.1.zip -Algorithm SHA256
 ```
