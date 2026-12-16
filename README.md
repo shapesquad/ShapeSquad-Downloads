@@ -17,6 +17,25 @@ Live Shapes and variations need the Artlets Shape engine: the first time one is 
 
 [All Godot addon versions](https://github.com/shapesquad/ShapeSquad-Downloads/releases?q=godot)
 
+## Artlets AI Bridge
+
+Use your own ChatGPT or Claude with the Artlets Assistant. The bridge is a small program on your computer that lets the Artlets site in your browser use **Codex** (your ChatGPT account) or **Claude Code** (your Claude account). Requests run on your own plan; Artlets never sees your AI account.
+
+**Not released yet:** version 0.1.0 will be published on npm as `@artlets/ai-bridge` and attached to this repository's Releases.
+
+You need [Node.js](https://nodejs.org/) 20 or newer, and [Codex](https://openai.com/codex/) or [Claude Code](https://claude.com/claude-code) installed and signed in.
+
+1. Start the bridge in a terminal:
+
+   ```powershell
+   npx @artlets/ai-bridge
+   ```
+
+2. In Artlets, open the Assistant, press Ctrl+M and choose **My ChatGPT** or **My Claude**, then click **Connect**.
+3. Click **Allow** in the page the bridge opens. Keep the terminal window open while you work; Ctrl+C stops the bridge.
+
+The bridge can do only what the Artlets page offers as tools: it cannot read your files or run commands, and it answers only artlets.co pages you have connected. To disconnect every page: `npx @artlets/ai-bridge unpair --all`. The bridge is MIT licensed (Shapesquad OÜ); its source, `README.md` and `CHANGELOG.md` are in the package.
+
 ## Checking a download
 
 Each file has a `.sha256` next to it in its release. In PowerShell:
