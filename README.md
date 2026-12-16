@@ -6,7 +6,7 @@ Public downloads for Artlets. The files are attached to this repository's [Relea
 
 An editor addon for Godot 4.7: receive Shapes sent from Artlets pages (Send to Godot), try variations, change their parameters and materials, move their doors, lids, drawers and wheels, and save them in your project as .glb files or live Shapes.
 
-**Latest: [Artlets for Godot 0.4.0](https://github.com/shapesquad/ShapeSquad-Downloads/releases/tag/godot-v0.4.0)**, [download artlets-godot-0.4.0.zip](https://github.com/shapesquad/ShapeSquad-Downloads/releases/download/godot-v0.4.0/artlets-godot-0.4.0.zip) (160 KB)
+**Latest: [Artlets for Godot 0.4.1](https://github.com/shapesquad/ShapeSquad-Downloads/releases/tag/godot-v0.4.1)**, [download artlets-godot-0.4.1.zip](https://github.com/shapesquad/ShapeSquad-Downloads/releases/download/godot-v0.4.1/artlets-godot-0.4.1.zip) (161 KB)
 
 1. Unzip it into your Godot project's folder, so that `addons/artlets/` sits next to `project.godot`.
 2. In Godot, open Project → Project Settings → Plugins and turn on **Artlets**.
@@ -45,5 +45,5 @@ The bridge can do only what the Artlets page offers as tools: it cannot read you
 Each file has a `.sha256` next to it in its release. In PowerShell:
 
 ```powershell
-Get-FileHash .\artlets-godot-0.4.0.zip -Algorithm SHA256
+Get-FileHash .\artlets-godot-0.4.1.zip -Algorithm SHA256
 ```
