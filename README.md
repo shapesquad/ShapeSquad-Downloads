@@ -21,20 +21,24 @@ Live Shapes and variations need the Artlets Shape engine: the first time one is 
 
 Use your own ChatGPT or Claude with the Artlets Assistant. The bridge is a small program on your computer that lets the Artlets site in your browser use **Codex** (your ChatGPT account) or **Claude Code** (your Claude account). Requests run on your own plan; Artlets never sees your AI account.
 
-**Not released yet:** version 0.1.0 will be published on npm as `@artlets/ai-bridge` and attached to this repository's Releases.
+**Latest: [Artlets AI Bridge 0.1.0](https://github.com/shapesquad/ShapeSquad-Downloads/releases/tag/ai-bridge-v0.1.0)**, [download artlets-ai-bridge-0.1.0.tgz](https://github.com/shapesquad/ShapeSquad-Downloads/releases/download/ai-bridge-v0.1.0/artlets-ai-bridge-0.1.0.tgz) (23 KB)
 
 You need [Node.js](https://nodejs.org/) 20 or newer, and [Codex](https://openai.com/codex/) or [Claude Code](https://claude.com/claude-code) installed and signed in.
 
-1. Start the bridge in a terminal:
+1. Start the bridge in a terminal (npx downloads it the first time):
 
    ```powershell
-   npx @artlets/ai-bridge
+   npx https://github.com/shapesquad/ShapeSquad-Downloads/releases/download/ai-bridge-v0.1.0/artlets-ai-bridge-0.1.0.tgz
    ```
+
+   Or download the file above and run `npx .\artlets-ai-bridge-0.1.0.tgz` in its folder.
 
 2. In Artlets, open the Assistant, press Ctrl+M and choose **My ChatGPT** or **My Claude**, then click **Connect**.
 3. Click **Allow** in the page the bridge opens. Keep the terminal window open while you work; Ctrl+C stops the bridge.
 
-The bridge can do only what the Artlets page offers as tools: it cannot read your files or run commands, and it answers only artlets.co pages you have connected. To disconnect every page: `npx @artlets/ai-bridge unpair --all`. The bridge is MIT licensed (Shapesquad OÜ); its source, `README.md` and `CHANGELOG.md` are in the package.
+The bridge can do only what the Artlets page offers as tools: it cannot read your files or run commands, and it answers only artlets.co pages you have connected. To disconnect every page, run the same command with `unpair --all` at the end. The bridge is MIT licensed (Shapesquad OÜ); its source, `README.md` and `CHANGELOG.md` are in the package.
+
+[All AI Bridge versions](https://github.com/shapesquad/ShapeSquad-Downloads/releases?q=ai-bridge)
 
 ## Checking a download
 
