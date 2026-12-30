@@ -33,6 +33,24 @@ To update: close Unity, delete `Packages/co.artlets.link` and unzip the new vers
 
 [All Unity package versions](https://github.com/shapesquad/ShapeSquad-Downloads/releases?q=unity)
 
+## Artlets for Unreal Engine
+
+The Artlets Link plugin for the Unreal editor (tried in Unreal Engine 5.9 on Windows): drag 3D assets from Artlets in your browser straight
+into the level, or send them to your project with Send to… → Unreal Engine. Each asset becomes a static mesh with its materials and
+textures in `Content/Artlets`. It is Python only: there is nothing to compile, also in projects without C++.
+
+**Latest: [Artlets for Unreal Engine 0.1.0](https://github.com/shapesquad/ShapeSquad-Downloads/releases/tag/unreal-v0.1.0)**, [download artlets-unreal-0.1.0.zip](https://github.com/shapesquad/ShapeSquad-Downloads/releases/download/unreal-v0.1.0/artlets-unreal-0.1.0.zip) (23 KB)
+
+1. Unzip it into your Unreal project's `Plugins` folder (make that folder if there is none), so that
+   `Plugins/ArtletsLink/ArtletsLink.uplugin` is there.
+2. Open the project. Unreal turns on the two plugins it needs, both its own: Python Editor Script Plugin and Interchange. In Artlets, open
+   **Send to…** on My assets and choose Unreal Engine: the browser asks once whether the page may reach apps on this computer.
+
+To update: close Unreal, delete `Plugins/ArtletsLink` and unzip the new version the same way. The plugin is MIT licensed
+(Shapesquad OÜ); `README.md` and `CHANGELOG.md` are in the zip.
+
+[All Unreal plugin versions](https://github.com/shapesquad/ShapeSquad-Downloads/releases?q=unreal)
+
 ## Artlets AI Bridge
 
 Use your own ChatGPT or Claude with the Artlets Assistant. The bridge is a small program on your computer that lets the Artlets site in your browser use **Codex** (your ChatGPT account) or **Claude Code** (your Claude account). Requests run on your own plan; Artlets never sees your AI account.
